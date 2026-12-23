@@ -1,4 +1,4 @@
-# Super Mario War & Super Cat Wars LITE for the NES and SNES Classic Edition
+# Super Bros War & Super Cat Wars LITE for the NES and SNES Classic Edition
 
 Both games run under RetroArch on consoles modded with hakchi2 CE. They share
 one libretro core and differ only in their game data and launcher.
@@ -39,7 +39,7 @@ If a game does not start, check `/tmp/CLV-H-SMWCE.log` or
 Finished packages are written to `hakchi/out`. The package script downloads the
 game files from their public sources, pinned to an exact version:
 
-- Super Mario War: [supermariowar-data](https://github.com/mmatyas/supermariowar-data/tree/c9e350c0c7ebdcb1ef9054f2d3acb63ff96091cd)
+- Super Bros War: [supermariowar-data](https://github.com/mmatyas/supermariowar-data/tree/c9e350c0c7ebdcb1ef9054f2d3acb63ff96091cd)
 - Super Cat Wars LITE: [libretro content downloads](https://bot.libretro.com/assets/cores/Super%20Bros%20War/)
 
 To change a game file, put your version in `overrides` inside that game's

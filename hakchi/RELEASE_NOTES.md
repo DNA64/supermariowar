@@ -1,8 +1,8 @@
-Super Mario War and Super Cat Wars LITE for the NES and SNES Classic Edition.
+Super Bros War and Super Cat Wars LITE for the NES and SNES Classic Edition.
 
 | Game | Package |
 |---|---|
-| Super Mario War | `CLV-H-SMWCE.clvg` |
+| Super Bros War | `CLV-H-SMWCE.clvg` |
 | Super Cat Wars LITE | `CLV-H-SCWCE.clvg` |
 
 ## Prerequisites

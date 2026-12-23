@@ -2,7 +2,7 @@
 Type=Application
 Exec=/bin/sh /var/games/CLV-H-SMWCE/smw
 Path=/var/saves/CLV-H-SMWCE
-Name=Super Mario War Classic Edition
+Name=Super Bros War - Classic Edition
 CePrefix=
 Icon=/CLV-H-SMWCE/CLV-H-SMWCE.png
 
@@ -14,7 +14,7 @@ Players=2
 Simultaneous=2
 ReleaseDate=2018-08-03
 SaveCount=0
-SortRawTitle=super mario war classic edition
+SortRawTitle=super bros war - classic edition
 SortRawPublisher=MMC
 Copyright=smwstuff.net
 
@@ -37,4 +37,4 @@ Select+Down returns to the menu.
 
 Prerequisites: RetroArch 1.9.10 Ozone
 
-SNES Classic Edition release by DNA64 (aka viral_dna). NES/Famicom support added for hakchi2 CE.
+Classic Edition releases by DNA64 (aka viral_dna) for Hakchi2 CE.

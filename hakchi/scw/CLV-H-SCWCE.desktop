@@ -1,0 +1,40 @@
+[Desktop Entry]
+Type=Application
+Exec=/bin/sh /var/games/CLV-H-SCWCE/scw
+Path=/var/saves/CLV-H-SCWCE
+Name=Super Cat Wars LITE - Classic Edition
+CePrefix=
+Icon=/CLV-H-SCWCE/CLV-H-SCWCE.png
+
+[X-CLOVER Game]
+Code=CLV-H-SCWCE
+TestID=0
+ID=0
+Players=2
+Simultaneous=2
+ReleaseDate=2022-03-29
+SaveCount=0
+SortRawTitle=super cat wars lite - classic edition
+SortRawPublisher=MMC
+Copyright=smwstuff.net
+
+[m2engage]
+regionTag=
+sortRawGenre=Fighting
+index=
+demo_time=
+country=us
+
+[Description]
+Text = 
+Runs on NES Classic, Famicom Mini, Famicom Mini Shonen Jump, SNES Classic and Super Famicom Mini (all regions).
+
+Controls: A = Jump, B = Run/Turbo, Start = Pause.
+Use power-up: Y on SNES pads, D-pad Up on NES/Famicom pads.
+Select+Down returns to the menu.
+
+Prerequisites: RetroArch 1.9.10 Ozone
+
+SNES Classic Edition release by DNA64 (aka viral_dna). NES/Famicom support added for hakchi2 CE.
+
+This mod is developed off SUPER MARIO WAR, a fanmade Super Mario deathmatch game developed by Florian Hufsky and Michael Schaffer (Two52) of 72dpiarmy. The current version of Super Cat Wars is based on SUPER MARIO WAR 2.0, a fork of the game developed by mmatyas (Fluffypillow). For more information about Super Mario War or Super Cat Wars LITE, please visit smwstuff.net

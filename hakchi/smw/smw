@@ -1,0 +1,78 @@
+#!/bin/sh
+# Super Mario War Classic Edition - hakchi2 CE launcher
+# Works on: NES Classic (USA/EUR), Famicom Mini, Famicom Mini Shonen Jump,
+#           SNES Classic (USA/EUR), Super Famicom Mini
+# Requires: RetroArch hmod (tested target: KMFD RetroArch 1.9.10 Ozone)
+
+GAME_CODE="CLV-H-SMWCE"
+GAME_FOLDER="smwce"
+LOG="/tmp/$GAME_CODE.log"
+
+log(){ echo "$*" >> "$LOG"; }
+: > "$LOG"
+
+# ---------------------------------------------------------------------------
+# 1. Locate the game data folder
+#    Normal sync : /var/games/<code>/smw     (/var/games -> active menu folder)
+#    Linked sync : <syncpath>/[<console>/].storage/<code>/smw
+#    hakchi rewrites the Exec path at sync time, so $0 already points at the
+#    right copy on every console/region. Only fall back to searching if not.
+# ---------------------------------------------------------------------------
+GAME_DIR=""
+SELF="$(readlink -f "$0" 2>/dev/null)"
+[ -n "$SELF" ] || SELF="$0"
+[ -f "$(dirname "$SELF")/$GAME_FOLDER/smw.game" ] && GAME_DIR="$(dirname "$SELF")/$GAME_FOLDER"
+
+if [ -z "$GAME_DIR" ]; then
+  for root in /var/games /media/hakchi/games /var/lib/hakchi/games /var/lib; do
+    [ -d "$root" ] || continue
+    found="$(find "$root" -type f -path "*/$GAME_CODE/$GAME_FOLDER/smw.game" 2>/dev/null | head -n 1)"
+    [ -n "$found" ] && GAME_DIR="$(dirname "$found")" && break
+  done
+fi
+
+if [ -z "$GAME_DIR" ]; then
+  echo "Super Mario War: unable to locate $GAME_FOLDER/smw.game" >&2
+  log "ERROR: game folder not found (0=$0)"
+  exit 1
+fi
+
+# ---------------------------------------------------------------------------
+# 2. Detect console family (same tests hakchi's softwareCheck uses, read-only)
+#    dp-hvcj in /etc/issue          -> Famicom Mini Shonen Jump  (2-button pads)
+#    boardtype dp-shvc              -> SNES / Super Famicom      (X/Y/L/R pads)
+#    anything else                  -> NES / Famicom             (2-button pads)
+#    Shonen Jump is tested first: it is built on the Super Famicom base.
+# ---------------------------------------------------------------------------
+console="nes"
+for base in /var/squashfs ""; do
+  [ -f "$base/etc/clover/boardtype" ] || continue
+  if grep -qF "dp-hvcj" "$base/etc/issue" 2>/dev/null; then
+    console="hvcj"
+  elif [ "$(cat "$base/etc/clover/boardtype")" = "dp-shvc" ]; then
+    console="snes"
+  fi
+  break
+done
+
+# ---------------------------------------------------------------------------
+# 3. Pick the input mapping
+#    smw_input_custom.cfg (if you create one) always wins.
+# ---------------------------------------------------------------------------
+case "$console" in
+  snes) INPUT_CFG="$GAME_DIR/smw_input_snes.cfg" ;;
+  *)    INPUT_CFG="$GAME_DIR/smw_input_nes.cfg" ;;
+esac
+[ -f "$GAME_DIR/smw_input_custom.cfg" ] && INPUT_CFG="$GAME_DIR/smw_input_custom.cfg"
+
+log "game_dir=$GAME_DIR console=$console input=$INPUT_CFG"
+
+cd "$GAME_DIR" || exit 1
+
+# retroarch-clover-child loads /etc/libretro/core/<arg1>_libretro.so;
+# climbing three levels lets it load the core bundled with the game instead.
+exec /bin/retroarch-clover \
+    "../../../$GAME_DIR/mmc_superbroswar" \
+    "$GAME_DIR/smw.game" \
+    --ra-extra \
+    --appendconfig="$INPUT_CFG"

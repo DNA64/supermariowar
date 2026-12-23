@@ -1,0 +1,40 @@
+[Desktop Entry]
+Type=Application
+Exec=/bin/sh /var/games/CLV-H-SMWCE/smw
+Path=/var/saves/CLV-H-SMWCE
+Name=Super Mario War Classic Edition
+CePrefix=
+Icon=/CLV-H-SMWCE/CLV-H-SMWCE.png
+
+[X-CLOVER Game]
+Code=CLV-H-SMWCE
+TestID=0
+ID=0
+Players=2
+Simultaneous=2
+ReleaseDate=2018-08-03
+SaveCount=0
+SortRawTitle=super mario war classic edition
+SortRawPublisher=MMC
+Copyright=smwstuff.net
+
+[m2engage]
+regionTag=
+sortRawGenre=Fighting
+index=
+demo_time=
+country=us
+
+[Description]
+Text = 
+A fan-made multiplayer Super Mario Bros. style deathmatch game. 
+
+Runs on NES Classic, Famicom Mini, Famicom Mini Shonen Jump, SNES Classic and Super Famicom Mini (all regions).
+
+Controls: A = Jump, B = Run/Turbo, Start = Pause.
+Use power-up: Y on SNES pads, D-pad Up on NES/Famicom pads.
+Select+Down returns to the menu.
+
+Prerequisites: RetroArch 1.9.10 Ozone
+
+SNES Classic Edition release by DNA64 (aka viral_dna). NES/Famicom support added for hakchi2 CE.

@@ -3,15 +3,10 @@
 Both games run under RetroArch on consoles modded with hakchi2 CE. They share
 one libretro core and differ only in their game data and launcher.
 
-## Install
+For downloads, prerequisites and installation, see the
+[main README](../README.md).
 
-| Game | Package |
-|---|---|
-| Super Mario War | [CLV-H-SMWCE.clvg](https://classicmods.net/repo/.repo/clvg/CLV-H-SMWCE.clvg) |
-| Super Cat Wars LITE | [CLV-H-SCWCE.clvg](https://classicmods.net/repo/.repo/clvg/CLV-H-SCWCE.clvg) |
-
-1. Install the RetroArch mod in hakchi2 CE (made for RetroArch 1.9.10 Ozone).
-2. Add the package to hakchi2 CE and sync.
+## Supported consoles
 
 The launcher is written for the NES Classic, Famicom Mini, Famicom Mini Shonen
 Jump, SNES Classic and Super Famicom Mini. It detects the console and picks the
@@ -42,8 +37,8 @@ If a game does not start, check `/tmp/CLV-H-SMWCE.log` or
     hakchi/build-package.sh scw
 
 Finished packages are written to `hakchi/out`. The package script takes the
-game data and icons from the released packages above, because they are not
-stored in this repository.
+game data and icons from the released packages, because they are not stored in
+this repository.
 
 The released packages are built with these scripts, from the source in this
 branch.

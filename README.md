@@ -1,13 +1,36 @@
-# NES and SNES Classic Edition port
+# Super Mario War & Super Cat Wars LITE for the NES and SNES Classic Edition
 
-This branch packages Super Mario War and Super Cat Wars LITE for hakchi2 CE.
-See [hakchi/README.md](hakchi/README.md) for downloads, controls and building.
-It is based on [superbroswar-libretro](https://github.com/libretro/superbroswar-libretro), whose README follows.
+Fan-made multiplayer deathmatch games, packaged for hakchi2 CE.
 
----
+## Downloads
 
-A fan-made multiplayer style deathmatch game 
+| Game | Package |
+|---|---|
+| Super Mario War | [CLV-H-SMWCE.clvg](https://classicmods.net/repo/.repo/clvg/CLV-H-SMWCE.clvg) |
+| Super Cat Wars LITE | [CLV-H-SCWCE.clvg](https://classicmods.net/repo/.repo/clvg/CLV-H-SCWCE.clvg) |
 
-To install, you need to go into your savefiles directory (e.g. ~/.config/retroarch/saves), as defined in your retroarch.cfg file (or in the RetroArch UI in Settings -> Directories), download the [data files](https://github.com/mmatyas/supermariowar-data/archive/refs/heads/master.zip) in it, unzip the data files, and rename the unzipped directory from `supermariowar-data-master` to `superbroswar`. Then enter `superbroswar` and create an empty file called smw.game.
+## Prerequisites
 
-To run, just do a `retroarch -L superbroswar_libretro.so ~/.config/retroarch/saves/superbroswar/smw.game` (adjusting for your platform of course, e.g. using superbroswar_libretro.dll on Windows). 
+- An NES or SNES Classic Edition modded with hakchi2 CE
+- RetroArch installed on the console
+
+Tested and confirmed working with RetroArch 1.9.10 Ozone.
+
+## Installation
+
+> [!WARNING]
+> When syncing to your NES/SNES Classic using hakchi2 CE, any games without a
+> checkmark in the list will be **REMOVED** from your system!
+
+1. Open hakchi2 CE.
+2. Drag and drop the `.clvg` file onto the hakchi2 CE window.
+3. Check the box next to the title under **Custom Games**.
+4. Sync.
+
+## More information
+
+- [Controls, troubleshooting, building and credits](hakchi/README.md)
+- [Report a problem](https://github.com/DNA64/supermariowar/issues)
+
+This branch is based on
+[superbroswar-libretro](https://github.com/libretro/superbroswar-libretro).

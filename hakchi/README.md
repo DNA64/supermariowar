@@ -36,19 +36,32 @@ If a game does not start, check `/tmp/CLV-H-SMWCE.log` or
     hakchi/build-package.sh smw
     hakchi/build-package.sh scw
 
-Finished packages are written to `hakchi/out`. The package script takes the
-game data and icons from the released packages, because they are not stored in
-this repository.
+Finished packages are written to `hakchi/out`. The package script downloads the
+game files from their public sources, pinned to an exact version:
 
-The released packages are built with these scripts, from the source in this
-branch.
+- Super Mario War: [supermariowar-data](https://github.com/mmatyas/supermariowar-data/tree/c9e350c0c7ebdcb1ef9054f2d3acb63ff96091cd)
+- Super Cat Wars LITE: [libretro content downloads](https://bot.libretro.com/assets/cores/Super%20Bros%20War/)
+
+To change a game file, put your version in `overrides` inside that game's
+folder, using the same path as the original.
+
+## Make a release
+
+Push a tag starting with `classic-mini-v`, and GitHub Actions builds the core
+and both packages and attaches them to a draft release:
+
+    git tag classic-mini-v1.0
+    git push origin classic-mini-v1.0
+
+Test the packages on a console, then publish the draft from the Releases page.
 
 ## What is here
 
-- `smw/`, `scw/`: launcher and menu entry for each game
+- `smw/`, `scw/`: launcher, menu entry, icons and file overrides for each game
 - `common/`: controller layouts and core info used by both
 - `build-core.sh`: cross-compiles the core
 - `build-package.sh`: assembles an installable package
+- `RELEASE_NOTES.md`: text used for each GitHub release
 
 ## Credits
 

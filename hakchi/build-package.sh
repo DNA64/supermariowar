@@ -10,7 +10,7 @@
 # exact version. Files in <game>/overrides replace the originals.
 set -eu
 SMW_REPO=https://github.com/mmatyas/supermariowar-data
-SMW_COMMIT=c9e350c0c7ebdcb1ef9054f2d3acb63ff96091cd
+SMW_COMMIT=95fd8a10340802b86baa5e3e1443b309963f72e9
 SCW_URL=https://bot.libretro.com/assets/cores/Super%20Bros%20War/Super%20Cat%20Wars%20LITE.zip
 SCW_SHA256=04de64ef68a0666b30f44043966e4ca3104544cd076fc0c17eec314a339549fa
 
@@ -67,7 +67,7 @@ def add_tree(prefix, root):
 if game == "smw":
     with tarfile.open(data) as t:
         for m in t:
-            if m.isfile():
+            if m.isfile() and not m.name.endswith(".gitignore"):
                 files[f"{folder}/{m.name}"] = t.extractfile(m).read()
     files[f"{folder}/smw.game"] = b""
 else:

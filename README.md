@@ -1,11 +1,11 @@
-# Super Bros War & Super Cat Wars LITE for the NES and SNES Classic Edition
+# Super Bros War & Super Cat Wars LITE for the NES, SNES and Genesis Classic Edition
 
 [![Build](https://github.com/DNA64/supermariowar/actions/workflows/classic-mini-release.yml/badge.svg)](https://github.com/DNA64/supermariowar/actions/workflows/classic-mini-release.yml)
 [![Release](https://img.shields.io/github/v/release/DNA64/supermariowar)](https://github.com/DNA64/supermariowar/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/DNA64/supermariowar/total)](https://github.com/DNA64/supermariowar/releases)
 [![Issues](https://img.shields.io/github/issues/DNA64/supermariowar)](https://github.com/DNA64/supermariowar/issues)
 
-[![Platform](https://img.shields.io/badge/platform-NES_%7C_SNES_Classic-red)](hakchi/README.md#supported-consoles)
+[![Platform](https://img.shields.io/badge/platform-NES_%7C_SNES_%7C_Genesis_Classic-red)](hakchi/README.md#supported-consoles)
 [![hakchi2 CE](https://img.shields.io/badge/requires-hakchi2_CE-orange)](https://github.com/TeamShinkansen/hakchi2)
 [![RetroArch](https://img.shields.io/badge/RetroArch-1.9.10_Ozone-blue)](#prerequisites)
 [![Core license: GPLv2](https://img.shields.io/badge/core_license-GPLv2-green)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
@@ -22,7 +22,7 @@ is the Classic Edition of Super Mario War.
 
 ## Prerequisites
 
-- An NES or SNES Classic Edition modded with hakchi2 CE
+- An NES Classic, SNES Classic or Genesis / Mega Drive Mini modded with hakchi2 CE
 - RetroArch installed on the console
 
 Tested and confirmed working with RetroArch 1.9.10 Ozone.
@@ -30,13 +30,16 @@ Tested and confirmed working with RetroArch 1.9.10 Ozone.
 ## Installation
 
 > [!WARNING]
-> When syncing to your NES/SNES Classic using hakchi2 CE, any games without a
+> When syncing to your console using hakchi2 CE, any games without a
 > checkmark in the list will be **REMOVED** from your system!
 
 1. Open hakchi2 CE.
 2. Drag and drop the `.clvg` file onto the hakchi2 CE window.
 3. Check the box next to the title under **Custom Games**.
 4. Sync.
+
+The same package works on every supported console. The Mega Drive Mini 2 is not
+supported.
 
 ## More information
 

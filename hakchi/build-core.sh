@@ -16,7 +16,10 @@ done
 cd "$ROOT"
 git submodule update --init
 make -f Makefile.libretro platform=unix clean
-LDFLAGS=-s make -f Makefile.libretro platform=unix \
+# "-z lazy" is needed on the Genesis / Mega Drive Mini. With "-z now" (the
+# compiler's default), glibc before 2.23 crashes while loading the core, because
+# it expects .rel.dyn and .rel.plt to be next to each other.
+LDFLAGS="-s -Wl,-z,lazy" make -f Makefile.libretro platform=unix \
     CC="$OUT/zig-cc" CXX="$OUT/zig-c++" -j"$JOBS"
 mv superbroswar_libretro.so "$OUT/mmc_superbroswar_libretro.so"
 echo "Built $OUT/mmc_superbroswar_libretro.so"

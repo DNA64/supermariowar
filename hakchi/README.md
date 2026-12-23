@@ -1,4 +1,4 @@
-# Super Bros War & Super Cat Wars LITE for the NES and SNES Classic Edition
+# Super Bros War & Super Cat Wars LITE for the NES, SNES and Genesis Classic Edition
 
 Both games run under RetroArch on consoles modded with hakchi2 CE. They share
 one libretro core and differ only in their game data and launcher.
@@ -9,22 +9,25 @@ For downloads, prerequisites and installation, see the
 ## Supported consoles
 
 The launcher is written for the NES Classic, Famicom Mini, Famicom Mini Shonen
-Jump, SNES Classic and Super Famicom Mini. It detects the console and picks the
-matching controller layout.
+Jump, SNES Classic, Super Famicom Mini and Genesis / Mega Drive Mini. It detects
+the console and picks the matching controller layout. The same package works on
+all of them.
+
+The Mega Drive Mini 2 is not supported.
 
 ## Controls
 
-| Action | SNES / Super Famicom | NES / Famicom / Shonen Jump |
-|---|---|---|
-| Jump | A | A |
-| Run / turbo | B | B |
-| Use stored power-up | Y | D-pad Up |
-| Pause | Start | Start |
-| Exit match | Select | Select |
-| Back to the console menu | Select + Down | Select + Down |
+| Action | SNES / Super Famicom | NES / Famicom / Shonen Jump | Genesis / Mega Drive Mini |
+|---|---|---|---|
+| Jump | A | A | C |
+| Run / turbo | B | B | B |
+| Use stored power-up | Y | D-pad Up | A |
+| Pause | Start | Start | Start |
+| Exit match | Select | Select | Mode (6-button pad only) |
+| Back to the console menu | Select + Down | Select + Down | Reset button on the console |
 
 To use your own layout, put a `smw_input_custom.cfg` in the game's data folder
-(`smwce` or `scwce`). It overrides both built-in layouts.
+(`smwce` or `scwce`). It overrides the built-in layouts.
 
 If a game does not start, check `/tmp/CLV-H-SMWCE.log` or
 `/tmp/CLV-H-SCWCE.log` on the console.
@@ -39,7 +42,7 @@ If a game does not start, check `/tmp/CLV-H-SMWCE.log` or
 Finished packages are written to `hakchi/out`. The package script downloads the
 game files from their public sources, pinned to an exact version:
 
-- Super Bros War: [supermariowar-data](https://github.com/mmatyas/supermariowar-data/tree/c9e350c0c7ebdcb1ef9054f2d3acb63ff96091cd)
+- Super Bros War: [supermariowar-data](https://github.com/mmatyas/supermariowar-data/tree/95fd8a10340802b86baa5e3e1443b309963f72e9)
 - Super Cat Wars LITE: [libretro content downloads](https://bot.libretro.com/assets/cores/Super%20Bros%20War/)
 
 To change a game file, put your version in `overrides` inside that game's
@@ -70,6 +73,6 @@ Test the packages on a console, then publish the draft from the Releases page.
 - Super Mario War 2.0: [mmatyas](https://github.com/mmatyas/supermariowar)
 - [libretro core](https://github.com/libretro/superbroswar-libretro): Philippe Simons
 - Super Cat Wars LITE: Hexelectron, based on Super Cat Tales by Neutronized
-- NES and SNES Classic Edition packages: DNA64 (viral_dna)
+- NES, SNES and Genesis Classic Edition packages: DNA64 (viral_dna)
 
 This is an unofficial fan project, not affiliated with or endorsed by Nintendo.

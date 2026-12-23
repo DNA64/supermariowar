@@ -1,4 +1,4 @@
-name: NES & SNES Classic Edition release
+name: Classic Edition release
 
 # Push a tag such as classic-mini-v1.0 to build both packages and attach them
 # to a draft release. Test the packages on a console, then publish the draft.
@@ -48,7 +48,7 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           gh release create "$TAG" --draft --verify-tag \
-            --title "NES & SNES Classic Edition ${TAG#classic-mini-}" \
+            --title "NES, SNES & Genesis Classic Edition ${TAG#classic-mini-}" \
             --notes-file hakchi/RELEASE_NOTES.md \
             hakchi/out/CLV-H-SMWCE.clvg \
             hakchi/out/CLV-H-SCWCE.clvg \

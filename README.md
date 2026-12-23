@@ -5,7 +5,7 @@
 Super Mario War is a fan-made multiplayer Super Mario Bros. style deathmatch game in which players try to beat one another in a variety of gameplay modes. You can play on teams, design your own levels, design your own worlds, and much more!
 
 > [!NOTE]
-> **NES and SNES Classic Edition:** Super Bros War and Super Cat Wars LITE are available for hakchi2 CE. Get the downloads and installation instructions on the [`classic-mini` branch](https://github.com/DNA64/supermariowar/tree/classic-mini). RetroArch is required (tested and confirmed working with RetroArch 1.9.10 Ozone).
+> **NES, SNES and Genesis Classic Edition:** Super Bros War and Super Cat Wars LITE are available for hakchi2 CE. Get the downloads and installation instructions on the [`classic-mini` branch](https://github.com/DNA64/supermariowar/tree/classic-mini). RetroArch is required (tested and confirmed working with RetroArch 1.9.10 Ozone).
 
 *Read this page in other languages: [한국어](README.ko.md)*
 

@@ -1,4 +1,4 @@
-# Super Bros War & Super Cat Wars LITE for the NES, SNES and Genesis Classic Edition
+# Super Bros War & Super Cat Wars for the NES, SNES and Genesis Classic Edition
 
 Both games run under RetroArch on consoles modded with hakchi2 CE. They share
 one libretro core and differ only in their game data and launcher.
@@ -43,7 +43,8 @@ Finished packages are written to `hakchi/out`. The package script downloads the
 game files from their public sources, pinned to an exact version:
 
 - Super Bros War: [supermariowar-data](https://github.com/mmatyas/supermariowar-data/tree/95fd8a10340802b86baa5e3e1443b309963f72e9)
-- Super Cat Wars LITE: [libretro content downloads](https://bot.libretro.com/assets/cores/Super%20Bros%20War/)
+- Super Cat Wars 2.1.1: [console-sized game files](https://github.com/DNA64/supermariowar/releases/tag/scw-data-2.1.1),
+  made from the [official download](https://gamejolt.com/games/supercatwars/627452) with `scw/prepare-data.py`
 
 To change a game file, put your version in `overrides` inside that game's
 folder, using the same path as the original.
@@ -64,6 +65,7 @@ Test the packages on a console, then publish the draft from the Releases page.
 - `common/`: controller layouts and core info used by both
 - `build-core.sh`: cross-compiles the core
 - `build-package.sh`: assembles an installable package
+- `scw/prepare-data.py`: makes the console-sized Super Cat Wars files
 - `RELEASE_NOTES.md`: text used for each GitHub release
 
 ## Credits
@@ -72,7 +74,8 @@ Test the packages on a console, then publish the draft from the Releases page.
   after the original Mario War by Samuele Poletto
 - Super Mario War 2.0: [mmatyas](https://github.com/mmatyas/supermariowar)
 - [libretro core](https://github.com/libretro/superbroswar-libretro): Philippe Simons
-- Super Cat Wars LITE: Hexelectron, based on Super Cat Tales by Neutronized
+- [Super Cat Wars](https://gamejolt.com/games/supercatwars/627452): EleCyon and Team SCW, based on
+  Super Cat Tales by Neutronized
 - NES, SNES and Genesis Classic Edition packages: DNA64 (viral_dna)
 
 This is an unofficial fan project, not affiliated with or endorsed by Nintendo or SEGA.

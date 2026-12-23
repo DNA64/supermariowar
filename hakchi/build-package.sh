@@ -11,8 +11,8 @@
 set -eu
 SMW_REPO=https://github.com/mmatyas/supermariowar-data
 SMW_COMMIT=95fd8a10340802b86baa5e3e1443b309963f72e9
-SCW_URL=https://bot.libretro.com/assets/cores/Super%20Bros%20War/Super%20Cat%20Wars%20LITE.zip
-SCW_SHA256=04de64ef68a0666b30f44043966e4ca3104544cd076fc0c17eec314a339549fa
+SCW_URL=https://github.com/DNA64/supermariowar/releases/download/scw-data-2.1.1/super-cat-wars-2.1.1-classic.zip
+SCW_SHA256=92c25fd2e17c3d809afcdec49a44c7df1d09fa3a84024578e495e107df8d41dd
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 OUT="$HERE/out"
@@ -34,7 +34,7 @@ if [ "$GAME" = smw ]; then
     git --git-dir="$DATA" archive --format=tar -o "$OUT/smw-data.tar" "$SMW_COMMIT"
     DATA="$OUT/smw-data.tar"
 else
-    DATA="$OUT/scw-data.zip"
+    DATA="$OUT/$(basename "$SCW_URL")"
     if [ ! -f "$DATA" ]; then
         curl -fsSL --retry 3 -o "$DATA.part" "$SCW_URL"
         mv "$DATA.part" "$DATA"

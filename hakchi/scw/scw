@@ -1,5 +1,5 @@
 #!/bin/sh
-# Super Cat Wars LITE Classic Edition - hakchi2 CE launcher
+# Super Cat Wars Classic Edition - hakchi2 CE launcher
 # Works on: NES Classic (USA/EUR), Famicom Mini, Famicom Mini Shonen Jump,
 #           SNES Classic (USA/EUR), Super Famicom Mini,
 #           Genesis Mini / Mega Drive Mini
@@ -7,7 +7,7 @@
 
 GAME_CODE="CLV-H-SCWCE"
 GAME_FOLDER="scwce"
-GAME_FILE="Super Cat Wars LITE.game"
+GAME_FILE="Super Cat Wars.game"
 LOG="/tmp/$GAME_CODE.log"
 
 log(){ echo "$*" >> "$LOG"; }
@@ -34,7 +34,7 @@ if [ -z "$GAME_DIR" ]; then
 fi
 
 if [ -z "$GAME_DIR" ]; then
-  echo "Super Cat Wars LITE: unable to locate $GAME_FOLDER/$GAME_FILE" >&2
+  echo "Super Cat Wars: unable to locate $GAME_FOLDER/$GAME_FILE" >&2
   log "ERROR: game folder not found (0=$0)"
   exit 1
 fi

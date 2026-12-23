@@ -1,19 +1,21 @@
-Super Bros War and Super Cat Wars LITE for the NES, SNES and Genesis Classic Edition.
+Super Bros War and Super Cat Wars for the NES, SNES and Genesis Classic Edition.
 
-## What's new in v1.1
+## What's new in v1.2
 
-- **Genesis / Mega Drive Mini support.** The same packages work on every supported console.
-- **Super Bros War game files updated** from August 2020 to July 2023, with around 100 more backgrounds, many new tilesets and more music. It now needs about 55 MB on the console.
-- New menu art for the Genesis / Mega Drive Mini.
+- **Super Cat Wars updated to 2.1.1**, the full version instead of LITE: 332 maps (up from 223), about 170 more skins, and many new tilesets and backgrounds. To fit on the console, it has the main soundtrack, world map music and most special map music at a lower quality. The Story Mode soundtrack and extra music packs are not included.
+- **Faster loading and much lower memory use** in both games.
+- **New box art** for both games on the NES and SNES Classic.
+- Support for larger tilesets, which the new Super Cat Wars maps need.
+- Clearer game descriptions, with the controls first.
 
-On the Genesis / Mega Drive Mini: C = Jump, B = Run, A = Use power-up, Start = Pause, Mode = Exit match (6-button pad only). The console's Reset button returns to the menu.
+On the Genesis / Mega Drive Mini: C = Jump, B = Run, A = Use power-up, Start = Pause, Mode = Exit match (6-button pad only). Press the console's Reset button twice to return to the menu.
 
 ## Downloads
 
 | Game | Package |
 |---|---|
 | Super Bros War | `CLV-H-SMWCE.clvg` |
-| Super Cat Wars LITE | `CLV-H-SCWCE.clvg` |
+| Super Cat Wars | `CLV-H-SCWCE.clvg` |
 
 ## Prerequisites
 
@@ -31,3 +33,5 @@ On the Genesis / Mega Drive Mini: C = Jump, B = Run, A = Use power-up, Start = P
 4. Sync.
 
 See the [README](https://github.com/DNA64/supermariowar/blob/classic-mini/hakchi/README.md) for controls and troubleshooting.
+
+Super Cat Wars is a free, non-commercial mod by EleCyon and Team SCW. Get the full version, with all the music, from its [official page](https://gamejolt.com/games/supercatwars/627452).

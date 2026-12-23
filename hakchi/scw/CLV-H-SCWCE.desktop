@@ -2,7 +2,7 @@
 Type=Application
 Exec=/bin/sh /var/games/CLV-H-SCWCE/scw
 Path=/var/saves/CLV-H-SCWCE
-Name=Super Cat Wars LITE - Classic Edition
+Name=Super Cat Wars - Classic Edition
 CePrefix=
 Icon=/CLV-H-SCWCE/CLV-H-SCWCE.png
 
@@ -12,9 +12,9 @@ TestID=0
 ID=0
 Players=2
 Simultaneous=2
-ReleaseDate=2022-03-29
+ReleaseDate=2025-08-01
 SaveCount=0
-SortRawTitle=super cat wars lite - classic edition
+SortRawTitle=super cat wars - classic edition
 SortRawPublisher=MMC
 Copyright=smwstuff.net
 
@@ -27,17 +27,18 @@ country=us
 
 [Description]
 Text = 
-Runs on NES Classic, Famicom Mini, Famicom Mini Shonen Jump, SNES Classic, Super Famicom Mini and Genesis / Mega Drive Mini (all regions).
+Genesis / Mega Drive Mini controls: C = Jump, B = Run/Turbo, A = Use power-up, Start = Pause.
+Press the console's Reset button twice to return to the menu.
 
-Controls: A = Jump, B = Run/Turbo, Start = Pause.
+S/NES Controls: A = Jump, B = Run/Turbo, Start = Pause.
 Use power-up: Y on SNES pads, D-pad Up on NES/Famicom pads.
 Select+Down returns to the menu.
 
-Genesis / Mega Drive Mini controls: C = Jump, B = Run/Turbo, A = Use power-up, Start = Pause.
-The Reset button on the console returns to the menu.
-
 Prerequisites: RetroArch 1.9.10 Ozone
+Runs on NES Classic, Famicom Mini, Famicom Mini Shonen Jump, SNES Classic, Super Famicom Mini and Genesis / Mega Drive Mini (all regions).
 
 SNES Classic Edition release by DNA64 (aka viral_dna). NES/Famicom support added for hakchi2 CE.
 
-This mod is developed off SUPER MARIO WAR, a fanmade Super Mario deathmatch game developed by Florian Hufsky and Michael Schaffer (Two52) of 72dpiarmy. The current version of Super Cat Wars is based on SUPER MARIO WAR 2.0, a fork of the game developed by mmatyas (Fluffypillow). For more information about Super Mario War or Super Cat Wars LITE, please visit smwstuff.net
+Super Cat Wars 2.1.1 by EleCyon and Team SCW, based on Super Cat Tales by Neutronized and on Super Mario War 2.0 by mmatyas. Super Mario War was created by Florian Hufsky and Michael Schaffer (Two52) of 72dpiarmy.
+
+Official page: gamejolt.com/games/supercatwars/627452

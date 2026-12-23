@@ -1,4 +1,4 @@
-# Super Bros War & Super Cat Wars LITE for the NES, SNES and Genesis Classic Edition
+# Super Bros War & Super Cat Wars for the NES, SNES and Genesis Classic Edition
 
 [![Build](https://github.com/DNA64/supermariowar/actions/workflows/classic-mini-release.yml/badge.svg)](https://github.com/DNA64/supermariowar/actions/workflows/classic-mini-release.yml)
 [![Release](https://img.shields.io/github/v/release/DNA64/supermariowar)](https://github.com/DNA64/supermariowar/releases/latest)
@@ -11,14 +11,15 @@
 [![Core license: GPLv2](https://img.shields.io/badge/core_license-GPLv2-green)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 
 Fan-made multiplayer deathmatch games, packaged for hakchi2 CE. Super Bros War
-is the Classic Edition of Super Mario War.
+is the Classic Edition of Super Mario War. Super Cat Wars is version 2.1.1 of
+[EleCyon's mod](https://gamejolt.com/games/supercatwars/627452).
 
 ## Downloads
 
 | Game | Package |
 |---|---|
 | Super Bros War | [CLV-H-SMWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SMWCE.clvg) |
-| Super Cat Wars LITE | [CLV-H-SCWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SCWCE.clvg) |
+| Super Cat Wars | [CLV-H-SCWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SCWCE.clvg) |
 
 ## Prerequisites
 

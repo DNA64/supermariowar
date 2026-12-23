@@ -27,17 +27,16 @@ country=us
 
 [Description]
 Text = 
-A fan-made multiplayer Super Mario Bros. style deathmatch game. 
-
-Runs on NES Classic, Famicom Mini, Famicom Mini Shonen Jump, SNES Classic, Super Famicom Mini and Genesis / Mega Drive Mini (all regions).
-
-Controls: A = Jump, B = Run/Turbo, Start = Pause.
-Use power-up: Y on SNES pads, D-pad Up on NES/Famicom pads.
-Select+Down returns to the menu.
+A fan-made multiplayer Super Mario Bros. style deathmatch game.
 
 Genesis / Mega Drive Mini controls: C = Jump, B = Run/Turbo, A = Use power-up, Start = Pause.
-The Reset button on the console returns to the menu.
+Press the console's Reset button twice to return to the menu.
+
+S/NES Controls: A = Jump, B = Run/Turbo, Start = Pause.
+Use power-up: Y on SNES pads, D-pad Up on NES/Famicom pads.
+Select+Down returns to the menu.
 
 Prerequisites: RetroArch 1.9.10 Ozone
 
 Classic Edition releases by DNA64 (aka viral_dna) for Hakchi2 CE.
+Runs on NES Classic, Famicom Mini, Famicom Mini Shonen Jump, SNES Classic, Super Famicom Mini and Genesis / Mega Drive Mini (all regions).

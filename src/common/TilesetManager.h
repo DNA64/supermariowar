@@ -6,6 +6,7 @@
 #include "map.h"
 
 #include "SDL.h"
+#include <string>
 #include <vector>
 
 class CTileset
@@ -35,24 +36,30 @@ class CTileset
 
 		void SaveTileset();
 
-    SDL_Surface * GetSurface(short iIndex) {
-        if (iIndex < 0 || iIndex > 2) return NULL;
-        return sSurfaces[iIndex];
-    }
+		// Loads the image on first use. The pointer is only valid until the next
+		// call, because the least recently used images may be freed.
+		SDL_Surface * GetSurface(short iIndex);
 
 	private:
 		char szName[256];
-		SDL_Surface * sSurfaces[3];
-		gfxSprite sSprites[3];
-
-		short iTileTypeSize;
 		char szTilesetPath[1024];
+		char szGfxPack[256];
+		std::string sPath;
+
+		gfxSprite sSprites[3];
+		bool fLoaded[3] = {false, false, false};
+		size_t iImageBytes[3] = {0, 0, 0};
+		unsigned long iLastUse[3] = {0, 0, 0};
+
+		static std::vector<CTileset*> alltilesets;
+		static size_t iTotalImageBytes;
+		static unsigned long iUseCounter;
+
+		void Unload(short iIndex);
+		static void FreeOldImages();
 
 		short iWidth, iHeight;
-
-		char szGfxPack[256];
-
-		TileType * tiletypes;
+		std::vector<TileType> tiletypes;
 };
 
 
@@ -78,12 +85,20 @@ class CTilesetManager : public SimpleDirectoryList
     }
 
 		CTileset * GetTileset(short iID);
-		SDL_Rect rRects[3][32][32];
+		SDL_Rect* GetRect(short size_id, short col, short row);
+		SDL_Rect* GetRect(short size_id, size_t idx);
 
     private:
         std::vector<CTileset*> tilesetlist;
-		CTileset * tClassicTileset;
+		CTileset* tClassicTileset = nullptr;
 		short iClassicTilesetIndex;
+
+		std::vector<SDL_Rect> rects_ingame;
+		std::vector<SDL_Rect> rects_preview;
+		std::vector<SDL_Rect> rects_thumb;
+		size_t max_tileset_cols = 0;
+
+		void InitTilesetRects();
 };
 
 #endif // TILESETMANAGER_H

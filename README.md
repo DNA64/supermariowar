@@ -1,13 +1,23 @@
 # Super Mario War & Super Cat Wars LITE for the NES and SNES Classic Edition
 
+[![Build](https://github.com/DNA64/supermariowar/actions/workflows/classic-mini-release.yml/badge.svg)](https://github.com/DNA64/supermariowar/actions/workflows/classic-mini-release.yml)
+[![Release](https://img.shields.io/github/v/release/DNA64/supermariowar)](https://github.com/DNA64/supermariowar/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/DNA64/supermariowar/total)](https://github.com/DNA64/supermariowar/releases)
+[![Issues](https://img.shields.io/github/issues/DNA64/supermariowar)](https://github.com/DNA64/supermariowar/issues)
+
+[![Platform](https://img.shields.io/badge/platform-NES_%7C_SNES_Classic-red)](hakchi/README.md#supported-consoles)
+[![hakchi2 CE](https://img.shields.io/badge/requires-hakchi2_CE-orange)](https://github.com/TeamShinkansen/hakchi2)
+[![RetroArch](https://img.shields.io/badge/RetroArch-1.9.10_Ozone-blue)](#prerequisites)
+[![Core license: GPLv2](https://img.shields.io/badge/core_license-GPLv2-green)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
+
 Fan-made multiplayer deathmatch games, packaged for hakchi2 CE.
 
 ## Downloads
 
 | Game | Package |
 |---|---|
-| Super Mario War | [CLV-H-SMWCE.clvg](https://classicmods.net/repo/.repo/clvg/CLV-H-SMWCE.clvg) |
-| Super Cat Wars LITE | [CLV-H-SCWCE.clvg](https://classicmods.net/repo/.repo/clvg/CLV-H-SCWCE.clvg) |
+| Super Mario War | [CLV-H-SMWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SMWCE.clvg) |
+| Super Cat Wars LITE | [CLV-H-SCWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SCWCE.clvg) |
 
 ## Prerequisites
 

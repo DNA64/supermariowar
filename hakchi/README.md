@@ -24,7 +24,7 @@ The Mega Drive Mini 2 is not supported.
 | Use stored power-up | Y | D-pad Up | A |
 | Pause | Start | Start | Start |
 | Exit match | Select | Select | Mode (6-button pad only) |
-| Back to the console menu | Select + Down | Select + Down | Reset button on the console |
+| Back to the console menu | Select + Down | Select + Down | Reset button on the console (2x) |
 
 To use your own layout, put a `smw_input_custom.cfg` in the game's data folder
 (`smwce` or `scwce`). It overrides the built-in layouts.
@@ -75,4 +75,4 @@ Test the packages on a console, then publish the draft from the Releases page.
 - Super Cat Wars LITE: Hexelectron, based on Super Cat Tales by Neutronized
 - NES, SNES and Genesis Classic Edition packages: DNA64 (viral_dna)
 
-This is an unofficial fan project, not affiliated with or endorsed by Nintendo.
+This is an unofficial fan project, not affiliated with or endorsed by Nintendo or SEGA.

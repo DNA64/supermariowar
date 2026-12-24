@@ -1,0 +1,409 @@
+maps/0scw.map
+maps/0smw Revisited.map
+maps/Cat_Rock Garden Chaos Edition.map
+maps/Cat_Rock Garden.map
+maps/ChipsTheCat_Lakevillage Lagoon.map
+maps/CindyWorks_Celeste_Mountain.map
+maps/CindyWorks_OldParisHouse.map
+maps/CindyWorks_Pipe_Madness.map
+maps/EleCyon_3D Land.map
+maps/EleCyon_A Tribute to Florian.map
+maps/EleCyon_A-maze-ing Digging.map
+maps/EleCyon_Abstraction.map
+maps/EleCyon_Acid Deposit.map
+maps/EleCyon_Acrobatic Awnings.map
+maps/EleCyon_Adobe Flash.map
+maps/EleCyon_Alex Bros.map
+maps/EleCyon_All Those Flashy Banners.map
+maps/EleCyon_Another Dimension.map
+maps/EleCyon_Asteroid Fields.map
+maps/EleCyon_Atmospheric Airworld.map
+maps/EleCyon_Aurum Labs.map
+maps/EleCyon_BOXBOY!.map
+maps/EleCyon_Bake Sale.map
+maps/EleCyon_Bamboo Rush.map
+maps/EleCyon_Battlefield.map
+maps/EleCyon_Beach Episode.map
+maps/EleCyon_Begging for supercat sumo.map
+maps/EleCyon_Bi Your Side.map
+maps/EleCyon_Big Alex.map
+maps/EleCyon_Big Block Playgrounds.map
+maps/EleCyon_Blissful Hill.map
+maps/EleCyon_Block Battlefield.map
+maps/EleCyon_Bloomhop.map
+maps/EleCyon_Boring Blue Bounce.map
+maps/EleCyon_Brawl At Work.map
+maps/EleCyon_Bridge over Troubled Air.map
+maps/EleCyon_Burgurgular Dance.map
+maps/EleCyon_Butter Building.map
+maps/EleCyon_Cacti Catastrophe.map
+maps/EleCyon_Can I just smile with you.map
+maps/EleCyon_Canyon of Perils.map
+maps/EleCyon_Castle Sentry.map
+maps/EleCyon_Child Play.map
+maps/EleCyon_Chute.map
+maps/EleCyon_Clash at Ramal.map
+maps/EleCyon_ClassicMario.map
+maps/EleCyon_Climb Up.map
+maps/EleCyon_Climberville.map
+maps/EleCyon_Congregation.map
+maps/EleCyon_Conveyor Layers.map
+maps/EleCyon_Conveyor Mountain.map
+maps/EleCyon_Cup of Coffee.map
+maps/EleCyon_Curved Prism.map
+maps/EleCyon_Dancing Lava Rock Geysers.map
+maps/EleCyon_Dancing Tower.map
+maps/EleCyon_Dark Flora Fury.map
+maps/EleCyon_Davy Jones Locker.map
+maps/EleCyon_Day of the Pipes.map
+maps/EleCyon_Demolition Site.map
+maps/EleCyon_Desktop.map
+maps/EleCyon_Destroy this wall!!.map
+maps/EleCyon_Diamond.map
+maps/EleCyon_Digital Rainbow.map
+maps/EleCyon_Dino Quake.map
+maps/EleCyon_Disgust Dust Bowl.map
+maps/EleCyon_Doomlight Sonata.map
+maps/EleCyon_Dragon Central.map
+maps/EleCyon_Dream Land Bout.map
+maps/EleCyon_Drop Wizard.map
+maps/EleCyon_Dry Temple.map
+maps/EleCyon_Ducky Rubber.map
+maps/EleCyon_Dune Volley.map
+maps/EleCyon_Eclipsed Pyramid.map
+maps/EleCyon_Electric Fortress.map
+maps/EleCyon_Enby Elysium.map
+maps/EleCyon_Espresso River SCW.map
+maps/EleCyon_Extreme Rubber.map
+maps/EleCyon_Face Off.map
+maps/EleCyon_Falls of Grace.map
+maps/EleCyon_Farmland Fight.map
+maps/EleCyon_Fiery Fury.map
+maps/EleCyon_Filipino Test.map
+maps/EleCyon_Final Field.map
+maps/EleCyon_First Cave.map
+maps/EleCyon_Flipworld.map
+maps/EleCyon_Floor by Floor.map
+maps/EleCyon_Flower Pot.map
+maps/EleCyon_Fort CTF.map
+maps/EleCyon_Fossil Frenzy.map
+maps/EleCyon_Fountain Park.map
+maps/EleCyon_Freezing Flows.map
+maps/EleCyon_Freighter Fighters.map
+maps/EleCyon_Generic Elevator.map
+maps/EleCyon_Geometry Dash.map
+maps/EleCyon_Girder Gauntlet.map
+maps/EleCyon_Goldcoal Express.map
+maps/EleCyon_Gooey Grotto.map
+maps/EleCyon_Gotta Zip.map
+maps/EleCyon_Green Greens.map
+maps/EleCyon_Green Towering Greens.map
+maps/EleCyon_Guldburg Night Shift.map
+maps/EleCyon_Hanging Weird Stuff.map
+maps/EleCyon_Heart Beat.map
+maps/EleCyon_Heightened Woodland.map
+maps/EleCyon_Helter Skater.map
+maps/EleCyon_Hikari Arena.map
+maps/EleCyon_Hill of the King.map
+maps/EleCyon_Holiday Tree.map
+maps/EleCyon_Home Spooky Home SCW.map
+maps/EleCyon_Honey I Enlarged The Stars.map
+maps/EleCyon_Hopskipdrake.map
+maps/EleCyon_I LOVE JACKPOTS LOLLL.map
+maps/EleCyon_Ice Cube.map
+maps/EleCyon_Icy Slide.map
+maps/EleCyon_Innovative Break Out.map
+maps/EleCyon_Just Fall.map
+maps/EleCyon_Kuiper Belt.map
+maps/EleCyon_Lava Pit.map
+maps/EleCyon_Leek Sword.map
+maps/EleCyon_Lets Dig Fossils.map
+maps/EleCyon_Lighthouse Island.map
+maps/EleCyon_Line Art.map
+maps/EleCyon_Lonely Log.map
+maps/EleCyon_Look! A Cliff!.map
+maps/EleCyon_Looking Glass.map
+maps/EleCyon_Lunar Station.map
+maps/EleCyon_March of the Robots.map
+maps/EleCyon_Merry-go-round.map
+maps/EleCyon_Mining Craft.map
+maps/EleCyon_Monkey Madness.map
+maps/EleCyon_Moon Crystal Arena.map
+maps/EleCyon_Moonsky Alley.map
+maps/EleCyon_Musicwave.map
+maps/EleCyon_Nesting Sector 17.map
+maps/EleCyon_Oops All Classic.map
+maps/EleCyon_Orbit.map
+maps/EleCyon_Pan Power.map
+maps/EleCyon_Parallel Processing.map
+maps/EleCyon_Pillars of Scare.map
+maps/EleCyon_Pipelift Tunnels.map
+maps/EleCyon_Pipis.map
+maps/EleCyon_Planet XYZ.map
+maps/EleCyon_Playground SCW.map
+maps/EleCyon_Plumbers Fantasy.map
+maps/EleCyon_Polluting Is Bad.map
+maps/EleCyon_Prison Keep.map
+maps/EleCyon_Pulley Up Your Platforms!.map
+maps/EleCyon_R(G)B.map
+maps/EleCyon_Race Day.map
+maps/EleCyon_Rainbow Roader.map
+maps/EleCyon_Rainbow Train.map
+maps/EleCyon_Rock n Lava.map
+maps/EleCyon_Rocky Noon.map
+maps/EleCyon_SS Doubloon.map
+maps/EleCyon_SYSTEM.map
+maps/EleCyon_Sandbar Chasers.map
+maps/EleCyon_Say Where the Fire Is.map
+maps/EleCyon_See you soon.map
+maps/EleCyon_Shifty Pipeventures.map
+maps/EleCyon_Shinji Ship.map
+maps/EleCyon_Shoreline Showdown.map
+maps/EleCyon_Shovel Beach.map
+maps/EleCyon_Sick Science Lab.map
+maps/EleCyon_Silly Red Shoes.map
+maps/EleCyon_Simple Ultima Map.map
+maps/EleCyon_Sky Islands.map
+maps/EleCyon_Sky Ruins.map
+maps/EleCyon_Slurp Stream.map
+maps/EleCyon_Solar System.map
+maps/EleCyon_Space Invaders.map
+maps/EleCyon_Spinturn.map
+maps/EleCyon_Spiral Race.map
+maps/EleCyon_Spore Springin.map
+maps/EleCyon_Star Shrine.map
+maps/EleCyon_Starfield.map
+maps/EleCyon_Stomp on The Button!.map
+maps/EleCyon_Strange Ice Range.map
+maps/EleCyon_Subcon Bootleg.map
+maps/EleCyon_Sunken Lost Ship.map
+maps/EleCyon_Sunset Love.map
+maps/EleCyon_Super Famicom Planet.map
+maps/EleCyon_Super Fowlst 2.map
+maps/EleCyon_Swamp Land.map
+maps/EleCyon_Switch Gates.map
+maps/EleCyon_That Map In The Trailer.map
+maps/EleCyon_The Crescent Estate.map
+maps/EleCyon_The Hot Trend.map
+maps/EleCyon_The Tree of Life.map
+maps/EleCyon_Torotoki Village.map
+maps/EleCyon_Totally Radish World.map
+maps/EleCyon_Trans Rights.map
+maps/EleCyon_Tread in the Clouds.map
+maps/EleCyon_Trilevator.map
+maps/EleCyon_VS Lord Kardius.map
+maps/EleCyon_Vendingbot.map
+maps/EleCyon_Who Dreams of Counting Sheep.map
+maps/EleCyon_Winterwood.map
+maps/EleCyon_Word Master.map
+maps/EleCyon_World 1-1.map
+maps/EleCyon_cool grassland lol.map
+maps/EleCyon_coolworld.map
+maps/EleCyon_death to wendy.map
+maps/EleCyon_dottedekis.map
+maps/EleCyon_ehehehe.map
+maps/EleCyon_hex plinko.map
+maps/EleCyon_kisaka.map
+maps/EleCyon_map_template.map
+maps/EleCyon_neichel.map
+maps/EleCyon_oh no it crashed.map
+maps/EleCyon_sans.map
+maps/EleCyon_warioware inc.map
+maps/Meow893_Cave stories.map
+maps/MrGreenman_Outpost1.map
+maps/SLKitten_UltimaPark.map
+maps/SnowKitty_Magic_Bridge.map
+maps/SnowKitty_Pizza_Time.map
+maps/TheDream64_Cat_Cliff.map
+maps/TheDream64_Cat_Tale.map
+maps/TheDream64_FRAGments.map
+maps/TheDream64_Great_Location.map
+maps/TheDream64_Hot_Spot.map
+maps/TheDream64_Item_Error.map
+maps/TheDream64_Mine.map
+maps/TheDream64_Not_How_That_Works.map
+maps/TheDream64_Pipe_Cycle.map
+maps/TheDream64_Slippin_Slopes.map
+maps/TheDream64_Up_in_a_Dream.map
+maps/gab_Desert_Bus.map
+maps/meow893_CloneChaos.map
+maps/razezx_Aesthetic Scrapyard.map
+maps/razezx_Amethyst Star.map
+maps/razezx_Ancient Artifact.map
+maps/razezx_Armored_City.map
+maps/razezx_Ashpile.map
+maps/razezx_Azure Jungle.map
+maps/razezx_Bathed in Glory.map
+maps/razezx_Blockfort Siege.map
+maps/razezx_Blue_Spring.map
+maps/razezx_Boneshaker.map
+maps/razezx_Bouncy Hills.map
+maps/razezx_Castle of Caffeine.map
+maps/razezx_Central Highway.map
+maps/razezx_Clown Fiesta.map
+maps/razezx_Comic_Book_Fight.map
+maps/razezx_Cookie Mountain.map
+maps/razezx_Coral Cavern.map
+maps/razezx_Cosmic City.map
+maps/razezx_Cozy Christmas.map
+maps/razezx_Crawla Combat.map
+maps/razezx_Crimson Crater.map
+maps/razezx_Deadlock.map
+maps/razezx_Death Alley.map
+maps/razezx_Digital Dungeon.map
+maps/razezx_Dirt Bird.map
+maps/razezx_Dolphin Bounce Pod.map
+maps/razezx_Dusk til Darkness.map
+maps/razezx_Dustbowl Drought.map
+maps/razezx_Eclipse Temple.map
+maps/razezx_Ectoplasm Mischief.map
+maps/razezx_Estrogen Lake.map
+maps/razezx_FIRE IN THE HOLE.map
+maps/razezx_Faded Domain.map
+maps/razezx_Fistbump Ruins.map
+maps/razezx_Flower Zone.map
+maps/razezx_Generic Kingdom.map
+maps/razezx_Ghost Princess Castle.map
+maps/razezx_Hidden Block Arena.map
+maps/razezx_Interstellar Communication.map
+maps/razezx_January Ridge.map
+maps/razezx_Jellyfish Sanctuary.map
+maps/razezx_Jurassic Gully.map
+maps/razezx_King Cloud Palace.map
+maps/razezx_Lucky Day.map
+maps/razezx_Lushy Landscape.map
+maps/razezx_Maximum Security.map
+maps/razezx_Monsters.map
+maps/razezx_Mt. Knottshurr.map
+maps/razezx_Mudhole Jungle.map
+maps/razezx_Neptunianflora.map
+maps/razezx_Nine Squares.map
+maps/razezx_Not Hole Base.map
+maps/razezx_Off-On Operation.map
+maps/razezx_Onigashima.map
+maps/razezx_POTOO.map
+maps/razezx_Panic at the Disco Room.map
+maps/razezx_Permafrost.map
+maps/razezx_Phantasm Shipwreck.map
+maps/razezx_Pinball Resort.map
+maps/razezx_Planet Bonus.map
+maps/razezx_Prismatical Dominator.map
+maps/razezx_Pyramid Blues.map
+maps/razezx_Quarry Day.map
+maps/razezx_RW Rocky.map
+maps/razezx_RW Snow.map
+maps/razezx_Rainbowframe Nexus.map
+maps/razezx_Realm of Black Magic.map
+maps/razezx_Recent Tab Level.map
+maps/razezx_Santas Toy Factory.map
+maps/razezx_Scarlet Tower II.map
+maps/razezx_Scarlet Tower.map
+maps/razezx_Secret Santa.map
+maps/razezx_Shivering Snowdown.map
+maps/razezx_Skull Fortress.map
+maps/razezx_Skyhigh_Hazard.map
+maps/razezx_Spleef.map
+maps/razezx_Station 22.map
+maps/razezx_Sunken Lab.map
+maps/razezx_Tempest Shrine II.map
+maps/razezx_Tempest Shrine.map
+maps/razezx_The Great Wave Off.map
+maps/razezx_Thermodynamics.map
+maps/razezx_Train Chase.map
+maps/razezx_Unsightreadable.map
+maps/razezx_Void Vortex.map
+maps/razezx_Volcanic Mines.map
+maps/razezx_Wither World.map
+maps/razezx_Workers_Honeyhome.map
+maps/razezx_X_marks_the_treasure.map
+maps/razezx_You are a Pirate!.map
+maps/razezx_Zero Item.map
+maps/razezx_bluebase.map
+maps/razezx_hmm today i will fish.map
+maps/razezx_i forgot the textures.map
+maps/razezx_shrooms.map
+maps/razezx_solarpunk.map
+maps/special/two52_special_bombboss_minigame.map
+maps/special/two52_special_bonushouse.map
+maps/special/two52_special_boxes_minigame.map
+maps/special/two52_special_fireboss_minigame.map
+maps/special/two52_special_hammerboss_minigame.map
+maps/special/two52_special_pipe_minigame.map
+maps/tour/EleCyon_PIPEGAME Airship.map
+worlds/SCT2 World 1/EleCyon_1-1 Neko House.map
+worlds/SCT2 World 1/EleCyon_1-2 Tin Soldiers.map
+worlds/SCT2 World 1/EleCyon_1-3 Turnip Fields.map
+worlds/SCT2 World 1/EleCyon_1-4 Windy River.map
+worlds/SCT2 World 1/EleCyon_1-5 Hikari City.map
+worlds/SCT2 World 1/EleCyon_1-6 Tin Soldiers Hideout.map
+worlds/SCT2 World 1/EleCyon_1-7 Power Plant.map
+worlds/SCT2 World 1/EleCyon_1-8 City Harbor.map
+worlds/SCT2 World 1/EleCyon_1-B Butterflies.map
+worlds/SCT2 World 1/EleCyon_VS Mizu.map
+worlds/STORY MODE/EleCyon_A Snow Tale.map
+worlds/STORY MODE/EleCyon_Ace Pilot Assault.map
+worlds/STORY MODE/EleCyon_Azure Lane Beatdown.map
+worlds/STORY MODE/EleCyon_Bloodstone Cellar.map
+worlds/STORY MODE/EleCyon_Broken Metropolis.map
+worlds/STORY MODE/EleCyon_By the Riverside.map
+worlds/STORY MODE/EleCyon_CBS-ABN TV Station.map
+worlds/STORY MODE/EleCyon_Canyon Cut.map
+worlds/STORY MODE/EleCyon_Cemetery in Moonlight.map
+worlds/STORY MODE/EleCyon_City Traffic Slam.map
+worlds/STORY MODE/EleCyon_Dark Mother Ship.map
+worlds/STORY MODE/EleCyon_Dark Towers.map
+worlds/STORY MODE/EleCyon_Darkgazer Duel.map
+worlds/STORY MODE/EleCyon_Desert Detour.map
+worlds/STORY MODE/EleCyon_Dracona Nest.map
+worlds/STORY MODE/EleCyon_Enter Hikari.map
+worlds/STORY MODE/EleCyon_Explosive Sea Duel.map
+worlds/STORY MODE/EleCyon_Glacier Gorge.map
+worlds/STORY MODE/EleCyon_Good Morning!.map
+worlds/STORY MODE/EleCyon_Great Battle at Guldburg.map
+worlds/STORY MODE/EleCyon_Highway Showdown.map
+worlds/STORY MODE/EleCyon_Hikari Arena Showdown.map
+worlds/STORY MODE/EleCyon_Hopping Oaks.map
+worlds/STORY MODE/EleCyon_Hot Spring Havoc.map
+worlds/STORY MODE/EleCyon_Hurricane Action.map
+worlds/STORY MODE/EleCyon_Junk Soldier Jam.map
+worlds/STORY MODE/EleCyon_Kardion Throne.map
+worlds/STORY MODE/EleCyon_Kaze Under Siege.map
+worlds/STORY MODE/EleCyon_Lake of the Giant Bonefish.map
+worlds/STORY MODE/EleCyon_Magumian Welcome.map
+worlds/STORY MODE/EleCyon_Mecha Big Fin.map
+worlds/STORY MODE/EleCyon_Mine Factory.map
+worlds/STORY MODE/EleCyon_Monastery Temple.map
+worlds/STORY MODE/EleCyon_Morning Breeze.map
+worlds/STORY MODE/EleCyon_Ninja Nights.map
+worlds/STORY MODE/EleCyon_Nowhere World.map
+worlds/STORY MODE/EleCyon_One Night Stay.map
+worlds/STORY MODE/EleCyon_PAWS MechaCannon Unit.map
+worlds/STORY MODE/EleCyon_RISE OF DARK KALLIO.map
+worlds/STORY MODE/EleCyon_Raider of the Dark.map
+worlds/STORY MODE/EleCyon_Rigs the Train Tanker.map
+worlds/STORY MODE/EleCyon_SHADOW ROBO-KALLIO.map
+worlds/STORY MODE/EleCyon_Skyscraper Scramble.map
+worlds/STORY MODE/EleCyon_SnowBrawl.map
+worlds/STORY MODE/EleCyon_Spirit King Reawakening.map
+worlds/STORY MODE/EleCyon_Spiritual Sands.map
+worlds/STORY MODE/EleCyon_Stadium Rave.map
+worlds/STORY MODE/EleCyon_Stealthy Halls.map
+worlds/STORY MODE/EleCyon_Stormy Swim Away.map
+worlds/STORY MODE/EleCyon_Super Cat Wars.map
+worlds/STORY MODE/EleCyon_Swimming to Shore.map
+worlds/STORY MODE/EleCyon_The Green Baron.map
+worlds/STORY MODE/EleCyon_Tin Pirates Reprise.map
+worlds/STORY MODE/EleCyon_Turnip Temple.map
+worlds/STORY MODE/EleCyon_Ultima Seaside Chaos.map
+worlds/STORY MODE/EleCyon_Water Temple Ruins.map
+worlds/STORY MODE/EleCyon_Wrecked District.map
+worlds/STORY MODE/EleCyon_Yokai Festival.map
+worlds/STORY MODE/StoryMode_(Placeholder).map
+worlds/Test Labs/EleCyon_Test Lab 1.map
+worlds/Test Labs/EleCyon_Test Lab 2.map
+worlds/Test Labs/EleCyon_Test Lab 3.map
+worlds/Test Labs/EleCyon_Test Lab 4.map
+worlds/Test Labs/EleCyon_Test Lab 5.map
+worlds/Test Labs/EleCyon_Test Lab 6.map
+worlds/Test Labs/EleCyon_Test Lab 7.map
+worlds/Test Labs/EleCyon_Test Lab FINALE!.map

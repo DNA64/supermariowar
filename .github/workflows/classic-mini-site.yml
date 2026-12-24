@@ -1,0 +1,92 @@
+name: Classic Edition package builder
+
+# Builds the web page that lets people choose their own maps, skins and music,
+# and puts it on the gh-pages branch, where GitHub Pages serves it.
+on:
+  push:
+    branches: [classic-mini]
+    paths:
+      - 'hakchi/**'
+      - '!hakchi/**.md'
+      - '.github/workflows/classic-mini-site.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: classic-mini-site
+  cancel-in-progress: true
+
+env:
+  # Newer Super Bros War data. Only its remastered sound effects are used.
+  SMW_NEW: 1139d89ef7e38368536317afd7db54cea2488d5b
+  SCW_FULL: super-cat-wars-2.1.1.7z
+  SCW_FULL_SHA256: 0660ef475c2550599611ef5f963541d20dc4f01e91bed234bf1dbb9eab1d8b8e
+
+jobs:
+  site:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install the tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy ffmpeg p7zip-full
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install ziglang==0.17.1 Pillow==12.0.0
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+
+      - name: Build the packages
+        run: |
+          hakchi/build-core.sh
+          hakchi/build-package.sh smw
+          hakchi/build-package.sh scw
+
+      - name: Get the remastered Super Bros War sounds
+        run: |
+          mkdir -p extra/smw/sfx/packs extra/scw
+          git init -q --bare smw-new.git
+          git --git-dir=smw-new.git fetch -q --depth 1 \
+            https://github.com/mmatyas/supermariowar-data "$SMW_NEW"
+          git --git-dir=smw-new.git archive FETCH_HEAD sfx/packs/Classic | tar x -C extra/smw
+          mv extra/smw/sfx/packs/Classic "extra/smw/sfx/packs/Classic 2024 remaster"
+
+      - name: Look for converted Super Cat Wars albums
+        id: albums
+        uses: actions/cache@v5
+        with:
+          path: extra/scw
+          key: scw-albums-${{ env.SCW_FULL_SHA256 }}-${{ hashFiles('hakchi/scw/prepare-data.py') }}
+
+      - name: Convert the Super Cat Wars albums
+        if: steps.albums.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release download scw-data-2.1.1 --pattern "$SCW_FULL"
+          echo "$SCW_FULL_SHA256  $SCW_FULL" | sha256sum -c
+          7z x -bso0 -oscw-full "$SCW_FULL" '*/data/music'
+          python3 hakchi/scw/prepare-data.py scw-full/*/data extra/scw --albums
+
+      - name: Make the site
+        run: |
+          python3 hakchi/builder/make-site.py site \
+            hakchi/out/CLV-H-SMWCE.clvg hakchi/out/CLV-H-SCWCE.clvg \
+            extra/smw extra/scw
+          du -sh site
+          test -z "$(find site -size +95M)"
+
+      - name: Publish it to the gh-pages branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd site
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -qm "Package builder from ${GITHUB_SHA::8}"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" gh-pages

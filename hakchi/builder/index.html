@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Bros War and Super Cat Wars package builder</title>
+<meta name="description" content="Choose the maps, skins and music for Super Bros War or Super Cat Wars, and get a package for hakchi2 CE.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="smw-skins.png">
+</head>
+<body>
+<header>
+  <h1>Build your own package</h1>
+  <p>Choose what goes into Super Bros War or Super Cat Wars. You get one package for hakchi2 CE, only as big as you make it.</p>
+  <div class="games" id="games" role="radiogroup" aria-label="Game"></div>
+</header>
+<main>
+  <section class="content" aria-label="Game content">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div id="panel" role="tabpanel" tabindex="-1"><p class="note">Loading the list of content…</p></div>
+  </section>
+  <aside class="pack" aria-label="Your package">
+    <div class="total"><strong id="size">–</strong><span>on the console</span></div>
+    <div class="bar" id="bar" aria-hidden="true"></div>
+    <ul class="key" id="key"></ul>
+    <div class="presets" id="presets" role="group" aria-label="Start from"></div>
+    <button class="get" id="get" disabled>Download package</button>
+    <p class="status" id="status" role="status"></p>
+    <details class="help">
+      <summary>How to install it</summary>
+      <ol>
+        <li>Install the RetroArch mod on your console with hakchi2 CE. The games were tested with KMFD’s RetroArch 1.9.10 Ozone.</li>
+        <li>If you already have the game, delete it from the list in hakchi2 CE first. Otherwise hakchi2 CE keeps the old files as well, and the game stays large.</li>
+        <li>Drag the downloaded <code>.clvg</code> file into hakchi2 CE.</li>
+        <li>Sync your games.</li>
+      </ol>
+      <p>Your browser puts the package together. Files that you add yourself are not sent anywhere.</p>
+    </details>
+  </aside>
+</main>
+<footer>
+  <p>Super Mario War was created by Florian Hufsky and Michael Schaffer (Two52) of 72dpiarmy, and is kept alive by <a href="https://github.com/mmatyas/supermariowar">mmatyas</a>. Super Cat Wars is by EleCyon and Team SCW. Its official home is on <a href="https://gamejolt.com/games/supercatwars/627452">Game Jolt</a>.</p>
+  <p>Console version by <a href="https://github.com/DNA64/supermariowar/tree/classic-mini">DNA64</a>. These are free fan projects. They are not connected with or endorsed by Nintendo, SEGA or Neutronized, and may not be sold.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

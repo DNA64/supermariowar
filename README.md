@@ -21,6 +21,9 @@ is the Classic Edition of Super Mario War. Super Cat Wars is version 2.1.1 of
 | Super Bros War | [CLV-H-SMWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SMWCE.clvg) |
 | Super Cat Wars | [CLV-H-SCWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SCWCE.clvg) |
 
+Short on space, or want everything? [Build your own package](https://dna64.github.io/supermariowar/)
+with only the maps, skins and music you want.
+
 ## Prerequisites
 
 - An NES Classic, SNES Classic or Genesis / Mega Drive Mini modded with hakchi2 CE
@@ -35,6 +38,8 @@ Tested and confirmed working with RetroArch 1.9.10 Ozone.
 > checkmark in the list will be **REMOVED** from your system!
 
 1. Open hakchi2 CE.
+   If you are updating, delete the old version from the games list and sync first.
+   hakchi2 CE keeps the old files otherwise, which can stop the game from working.
 2. Drag and drop the `.clvg` file onto the hakchi2 CE window.
 3. Check the box next to the title under **Custom Games**.
 4. Sync.

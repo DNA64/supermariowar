@@ -59,6 +59,19 @@ and both packages and attaches them to a draft release:
 
 Test the packages on a console, then publish the draft from the Releases page.
 
+## The package builder page
+
+`builder/` holds a web page where people choose their own maps, skins, music and
+sounds, and can add files of their own. The browser puts the package together.
+
+Each push to this branch that changes `hakchi/` makes the page again and puts it
+on the `gh-pages` branch (see `.github/workflows/classic-mini-site.yml`). The
+extra Super Cat Wars albums come from `super-cat-wars-2.1.1.7z`, the official
+download, attached to the `scw-data-2.1.1` release.
+
+`builder/previews/` holds one picture of every map. A new map without a picture
+still works, but shows a blank tile.
+
 ## What is here
 
 - `smw/`, `scw/`: launcher, menu entry, icons and file overrides for each game
@@ -66,6 +79,7 @@ Test the packages on a console, then publish the draft from the Releases page.
 - `build-core.sh`: cross-compiles the core
 - `build-package.sh`: assembles an installable package
 - `scw/prepare-data.py`: makes the console-sized Super Cat Wars files
+- `builder/`: the package builder page and the script that makes it
 - `RELEASE_NOTES.md`: text used for each GitHub release
 
 ## Credits

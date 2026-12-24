@@ -21,7 +21,7 @@ is the Classic Edition of Super Mario War. Super Cat Wars is version 2.1.1 of
 | Super Bros War | [CLV-H-SMWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SMWCE.clvg) |
 | Super Cat Wars | [CLV-H-SCWCE.clvg](https://github.com/DNA64/supermariowar/releases/latest/download/CLV-H-SCWCE.clvg) |
 
-Short on space, or want everything? [Build your own package](https://dna64.github.io/supermariowar/)
+Short on space, don't want some of the maps or want all the maps, sounds, everything? [CLICK HERE to Build your own package!](https://dna64.github.io/supermariowar/)
 with only the maps, skins and music you want, including custom assets from the [Super Mario War 72dpi Forum Discord Chat](https://discord.gg/89sydHZP2g), [Super Cat Wars Community Discord Server](https://discord.gg/jHJngCJXMr) or [smwstuff.net](https://smwstuff.net/browse/maps/) etc..
 
 ## Prerequisites

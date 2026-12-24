@@ -1,12 +1,9 @@
 Super Bros War and Super Cat Wars for the NES, SNES and Genesis Classic Edition.
 
-## What's new in v1.2
+## What's new in v1.3
 
-- **Super Cat Wars updated to 2.1.1**, the full version instead of LITE: 332 maps (up from 223), about 170 more skins, and many new tilesets and backgrounds. To fit on the console, it has the main soundtrack, world map music and most special map music at a lower quality. The Story Mode soundtrack and extra music packs are not included.
-- **Faster loading and much lower memory use** in both games.
-- **New box art** for both games on the NES and SNES Classic.
-- Support for larger tilesets, which the new Super Cat Wars maps need.
-- Clearer game descriptions, with the controls first.
+- **Super Bros War:** fixed the Kingdom High world, which could crash the game when selected in the World menu.
+- **Both games:** a damaged or badly made world, tour or map list can no longer crash the game while it loads.
 
 On the Genesis / Mega Drive Mini: C = Jump, B = Run, A = Use power-up, Start = Pause, Mode = Exit match (6-button pad only). Press the console's Reset button twice to return to the menu.
 
@@ -28,6 +25,7 @@ On the Genesis / Mega Drive Mini: C = Jump, B = Run, A = Use power-up, Start = P
 > When syncing to your console using hakchi2 CE, any games without a checkmark in the list will be **REMOVED** from your system!
 
 1. Open hakchi2 CE.
+   If you are updating, delete the old version from the games list and sync first. hakchi2 CE keeps the old files otherwise, which can stop the game from working.
 2. Drag and drop the `.clvg` file onto the hakchi2 CE window.
 3. Check the box next to the title under **Custom Games**.
 4. Sync.

@@ -1764,6 +1764,14 @@ short ReadTourStopSetting(short * iSetting, bool * fSetting, short iDefault, boo
     return 0;
 }
 
+//Copies text from a world or tour file, cutting it off if it doesn't fit
+template <size_t N>
+static void CopyText(char (&dest)[N], const char * src)
+{
+    strncpy(dest, src, N - 1);
+    dest[N - 1] = 0;
+}
+
 TourStop * ParseTourStopLine(char * buffer, int32_t iVersion[4], bool fIsWorld)
 {
     TourStop * ts = new TourStop();
@@ -1887,7 +1895,7 @@ TourStop * ParseTourStopLine(char * buffer, int32_t iVersion[4], bool fIsWorld)
                     else if (iWinnerPlace < 1 || iWinnerPlace > 4)
                         iWinnerPlace = 1;
 
-                    strcpy(ts->wsbBonuses[ts->iNumBonuses].szBonusString, pszStart);
+                    CopyText(ts->wsbBonuses[ts->iNumBonuses].szBonusString, pszStart);
 
                     ts->wsbBonuses[ts->iNumBonuses].iWinnerPlace = iWinnerPlace - 1;
 
@@ -2102,7 +2110,7 @@ TourStop * ParseTourStopLine(char * buffer, int32_t iVersion[4], bool fIsWorld)
 
         pszTemp = strtok(NULL, ",\n");
 
-        short iBonusOrdering = atoi(pszTemp);
+        short iBonusOrdering = pszTemp ? atoi(pszTemp) : 0;
         if (iBonusOrdering < 0 || iBonusOrdering > 1)
             iBonusOrdering = 0;
 
@@ -2119,7 +2127,7 @@ TourStop * ParseTourStopLine(char * buffer, int32_t iVersion[4], bool fIsWorld)
             if (pszEnd)
                 *pszEnd = 0;
 
-            strcpy(ts->szBonusText[ts->iBonusTextLines], pszStart);
+            CopyText(ts->szBonusText[ts->iBonusTextLines], pszStart);
 
             if (++ts->iBonusTextLines >= 5 || !pszEnd)
                 break;
@@ -2130,7 +2138,7 @@ TourStop * ParseTourStopLine(char * buffer, int32_t iVersion[4], bool fIsWorld)
         ts->iNumBonuses = 0;
         pszTemp = strtok(NULL, ",\n");
         while (pszTemp) {
-            strcpy(ts->wsbBonuses[ts->iNumBonuses].szBonusString, pszTemp);
+            CopyText(ts->wsbBonuses[ts->iNumBonuses].szBonusString, pszTemp);
 
             short iPowerupOffset = 0;
             if (pszTemp[0] == 'w' || pszTemp[0] == 'W')

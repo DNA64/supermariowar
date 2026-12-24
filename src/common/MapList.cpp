@@ -497,9 +497,13 @@ void MapList::ReadFilters()
     if (mfp) {
         while (fgets(buffer, 256, mfp)) {
             char * pszMapName = strtok(buffer, ",\n");
-            MapListNode * node = maps.find(pszMapName)->second;
+            if (!pszMapName)
+                continue;
 
-            if (maps.find(pszMapName) != maps.end()) {
+            std::multimap<std::string, MapListNode*>::iterator found = maps.find(pszMapName);
+
+            if (found != maps.end()) {
+                MapListNode * node = found->second;
                 bool fErrorReading = false;
                 for (short iFilter = 0; iFilter < NUM_AUTO_FILTERS; iFilter++) {
                     char * psz = strtok(NULL, ",\n");
